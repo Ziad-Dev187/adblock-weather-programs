@@ -6,8 +6,8 @@ Shared here for easy download.
 
 - **درع الإعلانات (Ad Shield)** — Android 11.19, Windows 38.12, browser extension 1.7.0
   https://github.com/Ziad-Dev187/adshield-naseem-programs/releases/tag/adshield-11.19-38.12-1.7.0
-- **نسيم (Naseem Weather)** — Android 21.2
-  https://github.com/Ziad-Dev187/adshield-naseem-programs/releases/tag/naseem-21.2
+- **نسيم (Naseem Weather)** — Android 21.3
+  https://github.com/Ziad-Dev187/adshield-naseem-programs/releases/tag/naseem-21.3
 
 Each release includes the ready program and its source package.
 
